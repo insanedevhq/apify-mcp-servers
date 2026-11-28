@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.insanedevhq/contact-details-scraper",
+  "title": "Contact Details Scraper",
+  "description": "Emails by type, phones, socials, legal name, address and VAT from a list of company websites.",
+  "version": "0.1.22",
+  "websiteUrl": "https://apify.com/insanedev/contact-details-scraper",
+  "repository": {
+    "url": "https://github.com/insanedevhq/apify-mcp-servers",
+    "source": "github",
+    "subfolder": "contact-details-scraper"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/insanedevhq/apify-mcp-servers/main/icons/contact-details-scraper.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=insanedev/contact-details-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your Apify API token as 'Bearer <token>' (free account: https://console.apify.com/settings/integrations). Not needed if your MCP client signs in with OAuth.",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

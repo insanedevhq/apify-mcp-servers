@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.insanedevhq/1688-scraper",
+  "title": "1688 Scraper",
+  "description": "Search 1688.com (Alibaba China wholesale) by keyword, link or photo: prices, MOQ, SKUs, suppliers.",
+  "version": "0.1.58",
+  "websiteUrl": "https://apify.com/insanedev/1688-scraper",
+  "repository": {
+    "url": "https://github.com/insanedevhq/apify-mcp-servers",
+    "source": "github",
+    "subfolder": "1688-scraper"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/insanedevhq/apify-mcp-servers/main/icons/1688-scraper.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=insanedev/1688-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your Apify API token as 'Bearer <token>' (free account: https://console.apify.com/settings/integrations). Not needed if your MCP client signs in with OAuth.",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
